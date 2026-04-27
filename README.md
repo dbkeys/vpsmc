@@ -64,7 +64,9 @@ vpsmc looks for its configuration file in this order:
 1. `./vpsmc.conf.json` (current directory)
 2. `~/vpsmc/vpsmc.conf.json`
 
-`make install` copies the example `vpsmc.conf.json` to `~/vpsmc/` automatically. Edit it to point to your data files:
+The bundled `vpsmc.conf.json` uses relative paths (`./servers.json`, `./logs/`) so the tool works out of the box from the cloned directory with the included example data.
+
+For a permanent installation, run `make install` — this copies the conf to `~/vpsmc/` and the binaries to `/usr/local/bin/`. Then edit `~/vpsmc/vpsmc.conf.json` to point to your own data:
 
 ```json
 {

@@ -1,9 +1,9 @@
 {
   "vpsmc_config": {
     "paths": {
-      "servers_json": "~/vpsmc/servers.json",
-      "log_directory": "~/vpsmc/logs/",
-      "exchange_rates_json": "~/vpsmc/xch-rates.USD.json"
+      "servers_json": "./servers.json",
+      "log_directory": "./logs/",
+      "exchange_rates_json": "./xch-rates.USD.json"
     },
     "settings": {
       "default_base_currency": "USD",
