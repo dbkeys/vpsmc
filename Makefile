@@ -24,17 +24,13 @@ rebooter: rebooter.o vpsmc_lib.o
 install: all
 	@echo "Creating ~/vpsmc data and log directories..."
 	@mkdir -p ~/vpsmc/logs
-	@if [ ! -f ~/vpsmc/servers.json ] && [ -f ./servers.json ]; then \
-		echo "Copying example servers.json to ~/vpsmc/"; \
-		cp ./servers.json ~/vpsmc/servers.json; \
-	fi
-	@if [ ! -f ~/vpsmc/vpsmc.conf.json ] && [ -f ./vpsmc.conf.json ]; then \
-		echo "Copying vpsmc.conf.json to ~/vpsmc/"; \
-		cp ./vpsmc.conf.json ~/vpsmc/vpsmc.conf.json; \
+	@if [ ! -f ~/vpsmc/vpsmc.conf.json ]; then \
+		echo "Installing vpsmc.conf.json to ~/vpsmc/ ..."; \
+		sed 's|"./|"~/vpsmc/|g' ./vpsmc.conf.json > ~/vpsmc/vpsmc.conf.json; \
 	fi
 	@echo "Installing binaries to /usr/local/bin/ (requires sudo)..."
 	@sudo cp $(EXECS) /usr/local/bin/
-	@echo "Done. Edit ~/vpsmc/servers.json to add your servers."
+	@echo "Done. Run vpsmc — the first-run wizard will guide you through adding servers."
 
 uninstall:
 	@echo "Removing binaries from /usr/local/bin/ (requires sudo)..."

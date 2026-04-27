@@ -7,6 +7,7 @@ rebooter
 
 # Runtime data (populated at runtime, not tracked)
 logs/
+servers.json
 servers.json.v*
 
 # Editor and IDE files

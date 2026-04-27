@@ -64,9 +64,11 @@ vpsmc looks for its configuration file in this order:
 1. `./vpsmc.conf.json` (current directory)
 2. `~/vpsmc/vpsmc.conf.json`
 
-The bundled `vpsmc.conf.json` uses relative paths (`./servers.json`, `./logs/`) so the tool works out of the box from the cloned directory with the included example data.
+The bundled `vpsmc.conf.json` uses relative paths (`./servers.json`, `./logs/`). There is no `servers.json` in the repo — on first run the built-in wizard prompts you to import servers from `~/.ssh/config` or add them manually.
 
-For a permanent installation, run `make install` — this copies the conf to `~/vpsmc/` and the binaries to `/usr/local/bin/`. Then edit `~/vpsmc/vpsmc.conf.json` to point to your own data:
+`make install` copies the conf to `~/vpsmc/vpsmc.conf.json` (rewriting paths to `~/vpsmc/`) and installs the binaries to `/usr/local/bin/`. After that, `servers.json` lives in `~/vpsmc/` and is never tracked by git.
+
+The installed conf looks like:
 
 ```json
 {
@@ -137,7 +139,7 @@ Each server is an entry in the `vpsmc.machines` array. The SSH **nick** must mat
 }
 ```
 
-Use `check-ssh.sh` to obtain and verify fingerprints for new servers before adding them.
+See `servers.json.example` in the repo root for a complete worked example. Use `check-ssh.sh` to obtain and verify fingerprints for new servers before adding them.
 
 ---
 
@@ -202,7 +204,8 @@ vpsmc/
 ├── rebooter.cpp       # Reboot/update management companion tool
 ├── Makefile
 ├── check-ssh.sh       # SSH connectivity and fingerprint verifier
-├── servers.json       # Your server fleet (edit this)
+├── servers.json.example  # Example fleet structure (reference only)
+├── servers.json       # Your server fleet — created by wizard, never committed
 ├── vpsmc.conf.json    # Application configuration
 └── nlohmann/
     └── json.hpp       # JSON library (header-only, bundled)
