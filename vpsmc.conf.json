@@ -1,0 +1,13 @@
+{
+  "vpsmc_config": {
+    "paths": {
+      "servers_json": "~/vpsmc/servers.json",
+      "log_directory": "~/vpsmc/logs/",
+      "exchange_rates_json": "~/vpsmc/xch-rates.USD.json"
+    },
+    "settings": {
+      "default_base_currency": "USD",
+      "ssh_connect_timeout_seconds": 10
+    }
+  }
+}

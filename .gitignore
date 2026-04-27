@@ -1,0 +1,15 @@
+# Compiled binaries
+vpsmc
+rebooter
+
+# Object files
+*.o
+
+# Runtime data (populated at runtime, not tracked)
+logs/
+servers.json.v*
+
+# Editor and IDE files
+*.swp
+*.swo
+.DS_Store

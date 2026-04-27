@@ -1,0 +1,384 @@
+{
+    "vpsmc": {
+        "machines": [
+            {
+                "ISP": "Linode",
+                "ISP_code": "LN",
+                "canonical_name": "web1.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 1,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 1000,
+                "network": {
+                    "ipv4": "192.0.2.1",
+                    "ipv6": ""
+                },
+                "nick": "web1",
+                "os": {
+                    "name": "Ubuntu",
+                    "version": "24.04"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:99",
+                        "SHA-256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00",
+                        "SHA-256": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:aa",
+                        "SHA-256": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "Web, Frontend",
+                "reboot_required": false,
+                "specs": {
+                    "cpu_cores": 2,
+                    "disk1_device": "/dev/sda",
+                    "disk1_mount": "/",
+                    "disk2_device": "",
+                    "disk2_mount": "",
+                    "disk2_used_percent": -1.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 34.0,
+                    "memory_gb": 3.814,
+                    "swap_gb": 0.0
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 0,
+                    "status": "none"
+                }
+            },
+            {
+                "ISP": "Hetzner",
+                "ISP_code": "HZ",
+                "canonical_name": "web2.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 2,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 600,
+                "network": {
+                    "ipv4": "192.0.2.2",
+                    "ipv6": ""
+                },
+                "nick": "web2",
+                "os": {
+                    "name": "Debian",
+                    "version": "12"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:aa",
+                        "SHA-256": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:11",
+                        "SHA-256": "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:bb",
+                        "SHA-256": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "Web, API",
+                "reboot_required": false,
+                "specs": {
+                    "cpu_cores": 2,
+                    "disk1_device": "/dev/sda",
+                    "disk1_mount": "/",
+                    "disk2_device": "",
+                    "disk2_mount": "",
+                    "disk2_used_percent": -1.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 51.0,
+                    "memory_gb": 1.937,
+                    "swap_gb": 1.0
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 3,
+                    "status": "pending"
+                }
+            },
+            {
+                "ISP": "DigitalOcean",
+                "ISP_code": "DO",
+                "canonical_name": "db1.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 3,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 2400,
+                "network": {
+                    "ipv4": "198.51.100.1",
+                    "ipv6": ""
+                },
+                "nick": "db1",
+                "os": {
+                    "name": "Ubuntu",
+                    "version": "22.04"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:cc",
+                        "SHA-256": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:22",
+                        "SHA-256": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:cc",
+                        "SHA-256": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "Database",
+                "reboot_required": false,
+                "specs": {
+                    "cpu_cores": 4,
+                    "disk1_device": "/dev/sda",
+                    "disk1_mount": "/",
+                    "disk2_device": "/dev/sdb",
+                    "disk2_mount": "/data",
+                    "disk2_used_percent": 62.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 28.0,
+                    "memory_gb": 7.629,
+                    "swap_gb": 2.0
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 0,
+                    "status": "none"
+                }
+            },
+            {
+                "ISP": "Vultr",
+                "ISP_code": "VU",
+                "canonical_name": "ns1.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 4,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 500,
+                "network": {
+                    "ipv4": "203.0.113.1",
+                    "ipv6": ""
+                },
+                "nick": "ns1",
+                "os": {
+                    "name": "Ubuntu",
+                    "version": "20.04"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:dd",
+                        "SHA-256": "JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:33",
+                        "SHA-256": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:dd",
+                        "SHA-256": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "DNS",
+                "reboot_required": true,
+                "specs": {
+                    "cpu_cores": 1,
+                    "disk1_device": "/dev/vda",
+                    "disk1_mount": "/",
+                    "disk2_device": "",
+                    "disk2_mount": "",
+                    "disk2_used_percent": -1.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 71.0,
+                    "memory_gb": 0.942,
+                    "swap_gb": 0.5
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 7,
+                    "status": "security"
+                }
+            },
+            {
+                "ISP": "Linode",
+                "ISP_code": "LN",
+                "canonical_name": "mail.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 5,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 1000,
+                "network": {
+                    "ipv4": "203.0.113.2",
+                    "ipv6": ""
+                },
+                "nick": "mail",
+                "os": {
+                    "name": "Debian",
+                    "version": "11"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:ee",
+                        "SHA-256": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:44",
+                        "SHA-256": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:ee",
+                        "SHA-256": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "Mail",
+                "reboot_required": false,
+                "specs": {
+                    "cpu_cores": 1,
+                    "disk1_device": "/dev/sda",
+                    "disk1_mount": "/",
+                    "disk2_device": "",
+                    "disk2_mount": "",
+                    "disk2_used_percent": -1.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 45.0,
+                    "memory_gb": 1.937,
+                    "swap_gb": 0.5
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 0,
+                    "status": "none"
+                }
+            },
+            {
+                "ISP": "Hetzner",
+                "ISP_code": "HZ",
+                "canonical_name": "dev.example.com",
+                "cost_currency": "USD",
+                "flags": {
+                    "c4": false,
+                    "o2": false,
+                    "s3": false
+                },
+                "id": 6,
+                "jump_host": "",
+                "last_checked": "2025-01-01T00:00:00Z",
+                "monthly_cost_cents": 1200,
+                "network": {
+                    "ipv4": "192.0.2.10",
+                    "ipv6": ""
+                },
+                "nick": "dev",
+                "os": {
+                    "name": "Ubuntu",
+                    "version": "22.04"
+                },
+                "public_keys": [
+                    {
+                        "MD5": "aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:ff",
+                        "SHA-256": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP=",
+                        "type": "RSA"
+                    },
+                    {
+                        "MD5": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:55",
+                        "SHA-256": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ=",
+                        "type": "ECDSA"
+                    },
+                    {
+                        "MD5": "99:88:77:66:55:44:33:22:11:00:ff:ee:dd:cc:bb:ff",
+                        "SHA-256": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR=",
+                        "type": "ED25519"
+                    }
+                ],
+                "purpose": "Dev, CI",
+                "reboot_required": false,
+                "specs": {
+                    "cpu_cores": 4,
+                    "disk1_device": "/dev/sda",
+                    "disk1_mount": "/",
+                    "disk2_device": "",
+                    "disk2_mount": "",
+                    "disk2_used_percent": -1.0,
+                    "disk3_device": "",
+                    "disk3_mount": "",
+                    "disk3_used_percent": -1.0,
+                    "disk_used_percent": 58.0,
+                    "memory_gb": 3.814,
+                    "swap_gb": 0.0
+                },
+                "status": "unknown",
+                "tags": [],
+                "updates": {
+                    "count": 2,
+                    "status": "pending"
+                }
+            }
+        ]
+    }
+}
